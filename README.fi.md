@@ -2,12 +2,9 @@
 
 Webots-robotiikan case study, jossa e-puck-robotti käyttää pyöräodometriaa, suuntakorjausta ja tilakonetta siirtyäkseen kohdepisteisiin ja palatakseen origoon puoliympyräreittiä pitkin.
 
-## Portfolio case study
+## Kieli
 
-Portfolio-sivu lisätään tähän, kun projekti on yhdistetty pääportfolioon:
-
-- Portfolio-sivu: `https://www.jibranhussain.com/projects/dead-reckoning-navigation/`
-- English README: [`README.md`](README.md)
+- [English README](README.md)
 
 ## Projektin yhteenveto
 
@@ -90,13 +87,13 @@ ROTATE1 → LINEAR1 → ROTATE2 → LINEAR2 → ROTATE3 → LINEAR3 → ROTATE_T
 
 Tämä tekee navigointilogiikasta luettavan ja helpottaa jokaisen liikevaiheen testaamista.
 
-## Todisteaineisto
+## Projektitiedostot
 
-| Todiste | Tiedosto |
+| Tiedosto | Kuvaus |
 |---|---|
-| Python-ohjain | [`dead_reckoning.py`](dead_reckoning.py) |
-| Tekninen raportti | [`Tehtävä3.Jibran.pdf`](Teht%C3%A4v%C3%A43.Jibran.pdf) |
-| Simulaatiovideo | [`dead_reckoning_simulation.mp4`](dead_reckoning_simulation.mp4) |
+| [`dead_reckoning.py`](dead_reckoning.py) | Python-ohjain |
+| [`Tehtävä3.Jibran.pdf`](Teht%C3%A4v%C3%A43.Jibran.pdf) | Tekninen raportti |
+| [`dead_reckoning_simulation.mp4`](dead_reckoning_simulation.mp4) | Simulaatiovideo |
 
 ## Mitä projekti osoittaa
 
@@ -111,4 +108,4 @@ Tämä tekee navigointilogiikasta luettavan ja helpottaa jokaisen liikevaiheen t
 
 ## Lisenssihuomio
 
-Lähdekoodi on julkaistu MIT-lisenssillä. Raportti ja mediatiedostot ovat mukana portfolio-todisteina ja opetuksellisena demonstraationa.
+Lähdekoodi on julkaistu MIT-lisenssillä. Raportit ja mediatiedostot ovat mukana projektin dokumentaationa ja demonstraatiomateriaalina.
