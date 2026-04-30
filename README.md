@@ -95,10 +95,12 @@ This keeps the navigation logic readable and makes each movement phase easier to
 | Evidence | File |
 |---|---|
 | Python controller | [`dead_reckoning.py`](dead_reckoning.py) |
-| Technical report | `Tehtävä3.Jibran.pdf` |
-| Simulation video | `dead_reckoning.vid.Jibran.mp4` |
+| Technical report | [`Tehtävä3.Jibran.pdf`](Teht%C3%A4v%C3%A43.Jibran.pdf) |
+| Simulation video | [`dead_reckoning.vid.Jibran.mp4`](dead_reckoning.vid.Jibran.mp4) |
 
-The PDF report and MP4 video should be uploaded to the repository as evidence files if they are not already present.
+## File naming note
+
+The simulation video is currently stored as `dead_reckoning.vid.Jibran.mp4`. For a cleaner repository name, it can be manually renamed in GitHub to `dead_reckoning_simulation.mp4`.
 
 ## What this project demonstrates
 
