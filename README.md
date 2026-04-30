@@ -2,12 +2,9 @@
 
 A Webots robotics case study where an e-puck robot uses wheel odometry, heading correction, and a state machine to navigate through target points and return to the origin through a semicircular path.
 
-## Portfolio case study
+## Language
 
-Portfolio page will be added here after the project is connected to the main portfolio:
-
-- Portfolio page: `https://www.jibranhussain.com/projects/dead-reckoning-navigation/`
-- Finnish README: [`README.fi.md`](README.fi.md)
+- [Finnish README](README.fi.md)
 
 ## Project summary
 
@@ -90,13 +87,13 @@ ROTATE1 → LINEAR1 → ROTATE2 → LINEAR2 → ROTATE3 → LINEAR3 → ROTATE_T
 
 This keeps the navigation logic readable and makes each movement phase easier to debug.
 
-## Evidence files
+## Project files
 
-| Evidence | File |
+| File | Description |
 |---|---|
-| Python controller | [`dead_reckoning.py`](dead_reckoning.py) |
-| Technical report | [`Tehtävä3.Jibran.pdf`](Teht%C3%A4v%C3%A43.Jibran.pdf) |
-| Simulation video | [`dead_reckoning_simulation.mp4`](dead_reckoning_simulation.mp4) |
+| [`dead_reckoning.py`](dead_reckoning.py) | Python controller |
+| [`Tehtävä3.Jibran.pdf`](Teht%C3%A4v%C3%A43.Jibran.pdf) | Technical report |
+| [`dead_reckoning_simulation.mp4`](dead_reckoning_simulation.mp4) | Simulation video |
 
 ## What this project demonstrates
 
@@ -111,4 +108,4 @@ This keeps the navigation logic readable and makes each movement phase easier to
 
 ## License note
 
-The source code is licensed under the MIT License. Report and media files are included as portfolio evidence and educational demonstration material.
+The source code is licensed under the MIT License. Reports and media files are included as supporting project documentation and demonstration material.
