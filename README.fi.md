@@ -96,11 +96,7 @@ Tämä tekee navigointilogiikasta luettavan ja helpottaa jokaisen liikevaiheen t
 |---|---|
 | Python-ohjain | [`dead_reckoning.py`](dead_reckoning.py) |
 | Tekninen raportti | [`Tehtävä3.Jibran.pdf`](Teht%C3%A4v%C3%A43.Jibran.pdf) |
-| Simulaatiovideo | [`dead_reckoning.vid.Jibran.mp4`](dead_reckoning.vid.Jibran.mp4) |
-
-## Tiedostonimihuomio
-
-Simulaatiovideo on tällä hetkellä nimellä `dead_reckoning.vid.Jibran.mp4`. Jos haluat repositoriosta vielä siistimmän, sen voi nimetä GitHubissa käsin muotoon `dead_reckoning_simulation.mp4`.
+| Simulaatiovideo | [`dead_reckoning_simulation.mp4`](dead_reckoning_simulation.mp4) |
 
 ## Mitä projekti osoittaa
 
